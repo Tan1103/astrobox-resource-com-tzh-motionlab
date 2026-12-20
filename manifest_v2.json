@@ -1,0 +1,42 @@
+{
+  "item": {
+    "id": "com.tzh.motionlab",
+    "restype": "quick_app",
+    "name": "运动实验室",
+    "description": "运动实验室是在小米手环 10 Pro 上查看手腕加速度的离线仪表。启动后静置校准，可查看合成加速度及 X、Y、Z 三个方向的变化，暂停后沿最近 12 秒的曲线查看。应用使用系统加速度计，不联网、不保存记录；快速转腕和持续加速会影响估算值。",
+    "preview": [
+      "media/01-live.png",
+      "media/02-reference.png",
+      "media/03-paused-x.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/MotionLab-0.5.2-cover.png",
+    "author": [
+      {
+        "name": "VinsonFather",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "GitHub 仓库",
+      "url": "https://github.com/Tan1103/MotionLab",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.5.2",
+      "file_name": "downloads/com.tzh.motionlab.debug.0.5.2.rpk",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "0.5.2",
+          "content": "支持静置校准，查看合成及 X、Y、Z 加速度和最近 12 秒曲线。\n已进行模拟器验证和两小时采样回放测试；真机兼容性和精度尚未验证。\n此 RPK 使用调试签名。"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
